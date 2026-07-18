@@ -1,0 +1,25 @@
+{
+  "name": "queuectl",
+  "version": "1.0.0",
+  "description": "A CLI application that manages background jobs.",
+  "main": "src/index.js",
+  "bin": {
+    "queuectl": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "worker": "node src/index.js worker start",
+    "dev": "node src/index.js",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "author": "",
+  "license": "ISC"
+}

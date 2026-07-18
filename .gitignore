@@ -1,0 +1,8 @@
+node_modules/
+database.sqlite
+database.sqlite-wal
+database.sqlite-shm
+logs/
+.env
+coverage/
+workers.pid
